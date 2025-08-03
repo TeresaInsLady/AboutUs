@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teresa Stewart - Insurance Agent</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+    header { background-color: #333; color: #fff; padding: 20px; text-align: center; }
+    header h1 { margin: 0; }
+    header p { margin: 5px 0; }
+    .container { width: 80%; margin: 20px auto; }
+    .section { margin-bottom: 20px; }
+    footer { background-color: #333; color: #fff; padding: 10px; text-align: center; }
+    a { color: #4CAF50; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h2 { color: #333; }
+    .list { list-style-type: disc; margin-left: 20px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Teresa Stewart - Licensed Insurance Agent</h1>
+  <p>Independent Contractor with Symmetry Financial Group</p>
+  <p>Helping Texans secure their financial future with the best coverage options.</p>
+</header>
+
+<div class="container">
+  <div class="section">
+    <h2>Welcome!</h2>
+    <p>Hello! I’m Teresa Stewart, and I am a licensed insurance agent in Texas. I work as an independent contractor with Symmetry Financial Group and have access to over 40 A+ rated insurance carriers. While I work independently for you, I also have a mentor who is licensed in 17 states to ensure that all your bases are covered.</p>
+  </div>
+
+  <div class="section">
+    <h2>How I Can Help You</h2>
+    <p>Here are some of the services I provide to ensure your financial security:</p>
+    <ul class="list">
+      <li><strong>Mortgage Protection:</strong> Protect your mortgage payments in the event of death, disability, or life-threatening illness.</li>
+      <li><strong>Debt-Free Life:</strong> Use the cash value of a specialized whole life insurance policy to pay off debt and build savings.</li>
+      <li><strong>Universal Life Insurance:</strong> Flexible tax-advantaged savings and guaranteed minimum interest rates.</li>
+      <li><strong>Retirement Protection:</strong> Secure your retirement with safety and guarantees from annuity products and Indexed Universal Life (IUL) insurance policies.</li>
+      <li><strong>Children's/Grandchildren's Policies:</strong> Provide future tax-free income and ensure insurability for your children or grandchildren.</li>
+      <li><strong>Final Expense Insurance:</strong> Ease the financial burden of your family with a guaranteed whole life policy.</li>
+      <li><strong>Cancer & Critical Illness Policies:</strong> Receive up to $100K to help with expenses if you are diagnosed with cancer or experience a critical illness.</li>
+      <li><strong>Policy Review:</strong> A free service to help you understand your current coverage and ensure you're fully protected.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>What We Offer</h2>
+    <p>With access to top-rated insurance companies such as Foresters Financial, Mutual of Omaha, TransAmerica, and many others, I can help you create a custom policy that meets your needs. We’ll take the time to fully understand your situation and work with you to find the perfect plan. From there, I will guide you through the entire process—from application to coverage confirmation.</p>
+  </div>
+
+  <div class="section">
+    <h2>Let's Talk!</h2>
+    <p>If you're looking for the right coverage or just need a second opinion on your current policy, I'd love to help. It’s a free service, and I’m here to guide you every step of the way.</p>
+    <p>Feel free to email me directly with any questions or to get started:</p>
+    <p><a href="mailto:teresa.stewart@example.com">teresa.stewart@example.com</a></p>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2025 Teresa Stewart, Licensed Insurance Agent. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
